@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أهلاً فيك</title>
+<meta name="claude:search" content="صفحة بنفسجية بسيطة فيها رسالة قصيرة بالعربي لزوار رابط البايو في انستجرام. الجمل تظهر واحدة ورا الثانية ثم ثلاثة خيارات تنفتح كل وحدة منها بالضغط وتعرض رسالة. تشبه صفحة رسالة أو قائمة منسدلة بسيطة.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #4a1f8f;
+  --bg-deep: #1d0b3d;
+  --text: #fbf7ff;
+  --accent: #e3c6ff;
+  --pill: #f3e5ff;
+  --pill-text: #3a1673;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #3b1675; --bg-deep: #140727; }
+}
+:root[data-theme="dark"] { --bg: #3b1675; --bg-deep: #140727; }
+html { height: 100%; scroll-padding-top: env(safe-area-inset-top, 0px); }
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  background: var(--bg-deep);
+  background-image:
+    radial-gradient(circle at 80% 8%, rgba(190,120,255,.45) 0, transparent 45%),
+    radial-gradient(circle at 10% 95%, rgba(120,70,220,.5) 0, transparent 50%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+  text-align: center;
+}
+main { width: 100%; max-width: 24rem; }
+.beats p { margin: 0; font-size: 2.6rem; font-weight: 900; line-height: 1.35; }
+.beats p + p { margin-top: .35rem; }
+.new { margin: 2.4rem 0 0; font-size: 1.35rem; font-weight: 500; color: var(--accent); }
+.ask {
+  display: inline-block;
+  margin-top: 1.4rem;
+  padding: 1rem 1.6rem;
+  border-radius: 999px;
+  background: var(--pill);
+  color: var(--pill-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+.warn { margin: 1.2rem 0 0; font-size: 1rem; font-weight: 500; color: var(--accent); opacity: .85; }
+.pick { margin: 2.2rem 0 .8rem; font-size: 1.05rem; font-weight: 500; color: var(--accent); }
+.options { display: grid; gap: .7rem; }
+.opt {
+  border-radius: 1.1rem;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(227,198,255,.28);
+  text-align: start;
+  overflow: hidden;
+}
+.opt[open] { background: rgba(255,255,255,.16); border-color: rgba(227,198,255,.5); }
+.opt summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem 1.2rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.opt summary::-webkit-details-marker { display: none; }
+.opt summary::after {
+  content: "";
+  width: .55rem;
+  height: .55rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg);
+  transition: transform .25s ease;
+  flex-shrink: 0;
+}
+.opt[open] summary::after { transform: rotate(-135deg); }
+.opt summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 1.1rem; }
+.opt .msg { margin: 0; padding: 0 1.2rem 1.2rem; font-size: 1.1rem; font-weight: 500; line-height: 1.9; animation: fade .35s ease; }
+.foot { margin: 2rem 0 0; font-size: .8rem; color: var(--accent); opacity: .7; }
+.step { opacity: 0; transform: translateY(10px); animation: show .8s ease forwards; }
+.s1 { animation-delay: .3s; } .s2 { animation-delay: 1.2s; } .s3 { animation-delay: 2.1s; }
+.s4 { animation-delay: 3.5s; } .s5 { animation-delay: 4.6s; } .s6 { animation-delay: 5.6s; }
+.s7 { animation-delay: 6.6s; } .s8 { animation-delay: 7.6s; }
+@keyframes show { to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .step { animation: none; opacity: 1; transform: none; }
+  .opt .msg { animation: none; }
+  .opt summary::after { transition: none; }
+}
+</style>
+<!-- ضع كود الإحصائيات (مثل GoatCounter) هنا قبل هذا السطر -->
+</head>
+<body>
+<main>
+  <div class="beats">
+    <p class="step s1">دخلت حسابي.</p>
+    <p class="step s2">شفت البايو.</p>
+    <p class="step s3">ودخلت الرابط.</p>
+  </div>
+  <p class="new step s4">وإذا أنت جديد، أنا تابعتك.</p>
+  <div class="ask step s5">رد المتابعة أو الغيها 💜</div>
+  <p class="warn step s6">وإذا ما رديت، بلغيها.</p>
+  <p class="pick step s7">اختر أنت أي واحد فيهم:</p>
+  <div class="options step s7">
+    <details class="opt" name="who">
+      <summary>متابع جديد 💜</summary>
+      <p class="msg">لو دخلته وأنت متابع جديد: إذا أنا أتابعك وأنت ما رديتها، ردها أو الغيها.</p>
+    </details>
+    <details class="opt" name="who">
+      <summary>متابع قديم 💜</summary>
+      <p class="msg">تابعتني وأنا تابعتك. وإذا تريد شي، ارجع للخاص وقل اللي تريده.</p>
+    </details>
+    <details class="opt" name="who">
+      <summary>ما يتابعني 💜</summary>
+      <p class="msg">أنت ما تتابعني، فإذا دخلت إلى هنا لازم تخرج وتتابعني.</p>
+    </details>
+  </div>
+  <p class="foot step s8">أي أحد يريد تعديل على هذه الصفحة، يرسل لي رسالة وأعدّل.</p>
+</main>
+</body>
+</html>
